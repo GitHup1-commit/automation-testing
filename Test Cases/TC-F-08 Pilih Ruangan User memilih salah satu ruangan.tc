@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-F-08 Pilih Ruangan User memilih salah satu ruangan</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c1e0c7d1-fba7-4a59-ad18-ece38fdd42bb</testCaseGuid>
+</TestCaseEntity>

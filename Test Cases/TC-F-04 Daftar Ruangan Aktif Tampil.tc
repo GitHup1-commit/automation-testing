@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Dashboard menampilkan informasi booking aktif seperti ruangan, tanggal, jam, atau status peminjaman</description>
+   <name>TC-F-04 Daftar Ruangan Aktif Tampil</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>87003ae2-99e1-4a81-abe0-665f9e6c2e59</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Nama</description>
+   <name>TC-F-02_Profil_User_Tampil</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7810e510-5d52-4bc1-b2d6-29fadd0d3c26</testCaseGuid>
+</TestCaseEntity>

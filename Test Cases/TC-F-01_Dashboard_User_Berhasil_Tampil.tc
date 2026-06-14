@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-F-01_Dashboard_User_Berhasil_Tampil</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c4be208d-eb16-411c-96b0-35471fc64b53</testCaseGuid>
+</TestCaseEntity>

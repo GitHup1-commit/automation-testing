@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-F-06 Daftar Ruangan Aktif Kosong</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e9fca81e-c314-44a8-b4e6-5bfd3efceee7</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-F-07_Pilih_Ruangan_Tombol_Ditekan-</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d5b1d67b-caaa-47a0-a2db-84ffa52b13c3</testCaseGuid>
+</TestCaseEntity>

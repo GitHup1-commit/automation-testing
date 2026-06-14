@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-F-05_Daftar_Ruangan_Aktif</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1ecaf00b-74cb-4b41-a8fe-104649cb02af</testCaseGuid>
+</TestCaseEntity>

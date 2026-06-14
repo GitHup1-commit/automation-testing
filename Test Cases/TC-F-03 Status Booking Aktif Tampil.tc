@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Nama</description>
+   <name>TC-F-03 Status Booking Aktif Tampil</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>50f084fc-550f-4705-8dc4-b5e1c5fceece</testCaseGuid>
+</TestCaseEntity>
